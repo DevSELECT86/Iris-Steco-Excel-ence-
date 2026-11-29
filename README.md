@@ -51,18 +51,7 @@ Pour chaque traitement, l’application crée un dossier horodaté dans le répe
 - Dossiers par type de documents copiés
 - `Liste des plans qui restent à tracer.txt`
 
-## 🛠️ Build / Exécution (Visual Studio)
-
-1. Ouvrir `Steco Excel(ence).sln`
-2. Restaurer les références si nécessaire
-3. Compiler en `Debug` ou `Release`
-4. Exécuter le projet de démarrage
-
 ## ⚠️ Notes
 
 - L’application utilise l’automatisation Excel (Interop) : Excel doit être disponible sur le poste.
 - Le code ferme les processus Excel en cours d’exécution pendant le traitement ; à utiliser avec précaution.
-
-## 📄 Licence
-
-Aucune licence définie pour le moment.
