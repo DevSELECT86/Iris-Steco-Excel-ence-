@@ -1,4 +1,4 @@
-# Steco Excel(ence)
+# Iris Steco Excel(ence)
 
 ![Capture d'écran de l'application](<Capture d'écran 2026-11-29 222254.png>)
 
